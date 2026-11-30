@@ -2,14 +2,14 @@
 section .data
 
 name:  db "siregon72"
-role:  db "Security Student"
+role:  db "Security Engineer"
 stack: db "ASM, C, Python"
-focus: db "Reverse Engineering, CTF"
+focus: db "Networking"
 
 section .text
 global _start
 
 _start:
-    call reverse
+    call connect
     jmp keep_learning
 ```
