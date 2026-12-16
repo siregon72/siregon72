@@ -1,3 +1,3 @@
-<p align="center">
-  <img src="./typing-cat.gif" width="300" alt="typing cat" />
-</p>
+### Hi, I'm Si Hoon 👋
+
+I'm studying to become a network security engineer.
